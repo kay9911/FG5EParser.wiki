@@ -1,1 +1,0 @@
-Building classes has a lot of markup involved.
